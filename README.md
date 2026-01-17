@@ -136,14 +136,3 @@ Potential enhancements I am considering:
 - Gradio for web interface
 - Matplotlib and Seaborn for visualization
 
-## License
-
-This project is available for educational and commercial use.
-
-## Author
-
-Purushotham CV
-
-## Acknowledgments
-
-This project was developed as part of a machine learning and NLP initiative to automate customer support ticket processing and improve response efficiency.
